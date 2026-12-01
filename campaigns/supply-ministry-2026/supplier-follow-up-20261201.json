@@ -2,24 +2,24 @@
   "brand": "supply-ministry",
   "slug": "supplier-follow-up-20261201",
   "subject": "Still waiting for a call back?",
-  "preheader": "Quotes, stock checks, delivery updates. Let us do the chasing.",
+  "preheader": "Three follow-ups later, you still can't give the person waiting an answer.",
   "intro": [
-    "You've made the call. Sent the email. Followed up. Still no answer.",
-    "Meanwhile, someone needs equipment, and you're still trying to get a straight answer."
+    "Monday, you send an equipment request.",
+    "Tuesday, you follow up. Wednesday, someone promises to call back. By Thursday, the person waiting for the equipment wants an update. You still don't have one."
   ],
-  "sectionTitle": "It shouldn't take three follow-ups",
+  "sectionTitle": "The wait lands with you",
   "body": [
-    "Whether you're assessing equipment, coordinating services or arranging an order, chasing a quote, stock confirmation or delivery update shouldn't take over your day.",
-    "Sometimes the answer is complicated. Getting someone to follow it through shouldn't be."
+    "Now you're chasing stock, a quote, a delivery date. One unanswered question turns into three more phone calls.",
+    "Meanwhile, the person who needs the equipment is still waiting. And somehow you're the one left explaining why."
   ],
-  "secondTitle": "Let us do the chasing",
+  "secondTitle": "Let us carry the follow-up",
   "secondBody": [
-    "Supply Ministry can help source assistive technology, check availability, explore practical alternatives, prepare quotes and coordinate delivery. We'll handle the supplier conversations and follow-up, and keep you informed about what's possible."
+    "Give Supply Ministry the equipment details and we'll talk to suppliers, check what's available, work through suitable alternatives, prepare the quote and coordinate delivery. If there's a hold-up, we'll tell you what's happening rather than leave you guessing."
   ],
-  "actionTitle": "Something stuck?",
+  "actionTitle": "Got one request going nowhere?",
   "actionBody": [
-    "Tell us what's needed, where it's going and any timing or configuration requirements. A de-identified outline is enough to start.",
-    "We'll look into the options and come back with a clear next step."
+    "A bed, a chair or something harder to source. Bring us in and we'll help work out the next step.",
+    "You've already got enough to do."
   ],
   "ctaLabel": "SEE HOW WE CAN HELP",
   "ctaUrl": "https://supplyministry.com.au/"
